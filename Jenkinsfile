@@ -24,7 +24,7 @@ stage('3. Code stability check'){
       success{
         echo 'SUCCESS:Pipeline executed successfully'
       }
-      failur{
+      failure{
         echo 'FAILURE:Pipeline failed'
       }
     }
