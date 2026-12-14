@@ -17,7 +17,7 @@ stage('3. Code stability check'){
   steps{
   echo 'Verifying pipeline execution'
   bat 'echo"Python executed successfully'
-    ]
+  }
   }
 }
     post{
